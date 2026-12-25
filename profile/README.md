@@ -1,0 +1,31 @@
+# TurnKey Linux apps test · Appliance di prova
+
+🇮🇹 **Italiano**
+
+Questa organizzazione raccoglie le prove di Daniele Lolli sulle appliance di
+[TurnKey Linux](https://www.turnkeylinux.org): copie di lavoro delle appliance, aggiornamenti e nuove versioni sperimentali.
+Non è un'organizzazione ufficiale di TurnKey Linux: le appliance ufficiali sono in
+[turnkeylinux-apps](https://github.com/turnkeylinux-apps).
+Ogni appliance è in un repository `turnkey-<nome>`; i risultati delle prove, la guida e gli script per creare
+ISO e template LXC sono in [turnkeylinux-apps-test.github.io](https://github.com/turnkeylinux-apps-test/turnkeylinux-apps-test.github.io).
+Le immagini pubblicate sono tutte pre-release, da non usare in produzione:
+per ora ci sono quelle di [Moodle](https://github.com/turnkeylinux-apps-test/turnkey-moodle/releases).
+
+L'unico collaboratore è Daniele Lolli ([UncleDan](https://github.com/UncleDan)).
+Al momento non sono aperte candidature per collaborare.
+
+---
+
+🇬🇧 **English**
+
+This organization collects Daniele Lolli's tests on [TurnKey Linux](https://www.turnkeylinux.org) appliances:
+working copies of the appliances, updates and experimental new versions.
+It is not an official TurnKey Linux organization: the official appliances are in
+[turnkeylinux-apps](https://github.com/turnkeylinux-apps).
+Each appliance is in a `turnkey-<name>` repository; the test results, the guide and the scripts to build
+ISOs and LXC templates are in [turnkeylinux-apps-test.github.io](https://github.com/turnkeylinux-apps-test/turnkeylinux-apps-test.github.io).
+All published images are pre-releases, not for production use:
+for now, the [Moodle](https://github.com/turnkeylinux-apps-test/turnkey-moodle/releases) ones are available.
+
+The only contributor is Daniele Lolli ([UncleDan](https://github.com/UncleDan)).
+We are not accepting applications to contribute at this time.

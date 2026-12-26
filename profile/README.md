@@ -9,7 +9,17 @@ Non è un'organizzazione ufficiale di TurnKey Linux: le appliance ufficiali sono
 Ogni appliance è in un repository `turnkey-<nome>`; i risultati delle prove, la guida e gli script per creare
 ISO e template LXC sono in [turnkeylinux-apps-test.github.io](https://github.com/turnkeylinux-apps-test/turnkeylinux-apps-test.github.io).
 Le immagini pubblicate sono tutte pre-release, da non usare in produzione:
-per ora ci sono quelle di [Moodle](https://github.com/turnkeylinux-apps-test/turnkey-moodle/releases).
+per TurnKey 19.1.1 ci sono quelle di
+[Moodle](https://github.com/turnkeylinux-apps-test/turnkey-moodle/releases),
+[Proxy Server](https://github.com/turnkeylinux-apps-test/turnkey-proxyserver/releases),
+[ejabberd](https://github.com/turnkeylinux-apps-test/turnkey-ejabberd/releases),
+[Forgejo](https://github.com/turnkeylinux-apps-test/turnkey-forgejo/releases),
+[RustDesk](https://github.com/turnkeylinux-apps-test/turnkey-rustdesk/releases),
+[vtiger CRM](https://github.com/turnkeylinux-apps-test/turnkey-vtigercrm/releases),
+[SuiteCRM](https://github.com/turnkeylinux-apps-test/turnkey-suitecrm/releases),
+[GitLab](https://github.com/turnkeylinux-apps-test/turnkey-gitlab/releases),
+[OpenSTAManager](https://github.com/turnkeylinux-apps-test/turnkey-openstamanager/releases)
+e [Plone](https://github.com/turnkeylinux-apps-test/turnkey-plone/releases).
 
 L'unico collaboratore è Daniele Lolli ([UncleDan](https://github.com/UncleDan)).
 Al momento non sono aperte candidature per collaborare.
@@ -25,7 +35,17 @@ It is not an official TurnKey Linux organization: the official appliances are in
 Each appliance is in a `turnkey-<name>` repository; the test results, the guide and the scripts to build
 ISOs and LXC templates are in [turnkeylinux-apps-test.github.io](https://github.com/turnkeylinux-apps-test/turnkeylinux-apps-test.github.io).
 All published images are pre-releases, not for production use:
-for now, the [Moodle](https://github.com/turnkeylinux-apps-test/turnkey-moodle/releases) ones are available.
+for TurnKey 19.1.1 there are images of
+[Moodle](https://github.com/turnkeylinux-apps-test/turnkey-moodle/releases),
+[Proxy Server](https://github.com/turnkeylinux-apps-test/turnkey-proxyserver/releases),
+[ejabberd](https://github.com/turnkeylinux-apps-test/turnkey-ejabberd/releases),
+[Forgejo](https://github.com/turnkeylinux-apps-test/turnkey-forgejo/releases),
+[RustDesk](https://github.com/turnkeylinux-apps-test/turnkey-rustdesk/releases),
+[vtiger CRM](https://github.com/turnkeylinux-apps-test/turnkey-vtigercrm/releases),
+[SuiteCRM](https://github.com/turnkeylinux-apps-test/turnkey-suitecrm/releases),
+[GitLab](https://github.com/turnkeylinux-apps-test/turnkey-gitlab/releases),
+[OpenSTAManager](https://github.com/turnkeylinux-apps-test/turnkey-openstamanager/releases)
+and [Plone](https://github.com/turnkeylinux-apps-test/turnkey-plone/releases).
 
 The only contributor is Daniele Lolli ([UncleDan](https://github.com/UncleDan)).
 We are not accepting applications to contribute at this time.

@@ -18,7 +18,8 @@ per TurnKey 19.1.1 ci sono quelle di
 [vtiger CRM](https://github.com/turnkeylinux-apps-test/turnkey-vtigercrm/releases),
 [SuiteCRM](https://github.com/turnkeylinux-apps-test/turnkey-suitecrm/releases),
 [GitLab](https://github.com/turnkeylinux-apps-test/turnkey-gitlab/releases),
-[OpenSTAManager](https://github.com/turnkeylinux-apps-test/turnkey-openstamanager/releases)
+[OpenSTAManager](https://github.com/turnkeylinux-apps-test/turnkey-openstamanager/releases),
+[WordPress](https://github.com/turnkeylinux-apps-test/turnkey-wordpress/releases)
 e [Plone](https://github.com/turnkeylinux-apps-test/turnkey-plone/releases).
 
 L'unico collaboratore è Daniele Lolli ([UncleDan](https://github.com/UncleDan)).
@@ -44,7 +45,8 @@ for TurnKey 19.1.1 there are images of
 [vtiger CRM](https://github.com/turnkeylinux-apps-test/turnkey-vtigercrm/releases),
 [SuiteCRM](https://github.com/turnkeylinux-apps-test/turnkey-suitecrm/releases),
 [GitLab](https://github.com/turnkeylinux-apps-test/turnkey-gitlab/releases),
-[OpenSTAManager](https://github.com/turnkeylinux-apps-test/turnkey-openstamanager/releases)
+[OpenSTAManager](https://github.com/turnkeylinux-apps-test/turnkey-openstamanager/releases),
+[WordPress](https://github.com/turnkeylinux-apps-test/turnkey-wordpress/releases)
 and [Plone](https://github.com/turnkeylinux-apps-test/turnkey-plone/releases).
 
 The only contributor is Daniele Lolli ([UncleDan](https://github.com/UncleDan)).

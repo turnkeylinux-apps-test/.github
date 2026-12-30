@@ -22,6 +22,11 @@ per TurnKey 19.1.1 ci sono quelle di
 [WordPress](https://github.com/turnkeylinux-apps-test/turnkey-wordpress/releases)
 e [Plone](https://github.com/turnkeylinux-apps-test/turnkey-plone/releases).
 
+**Progetti alpha**, ancora all'inizio e da provare solo su macchine di test:
+[Mail Server](https://github.com/turnkeylinux-apps-test/turnkey-mailserver/releases) (server di posta) e
+[PBX](https://github.com/turnkeylinux-apps-test/turnkey-pbx/releases) (centralino telefonico).
+Lo stato è nella [pagina delle prove](https://github.com/turnkeylinux-apps-test/turnkeylinux-apps-test.github.io#alpha-projects).
+
 L'unico collaboratore è Daniele Lolli ([UncleDan](https://github.com/UncleDan)).
 Al momento non sono aperte candidature per collaborare.
 
@@ -48,6 +53,11 @@ for TurnKey 19.1.1 there are images of
 [OpenSTAManager](https://github.com/turnkeylinux-apps-test/turnkey-openstamanager/releases),
 [WordPress](https://github.com/turnkeylinux-apps-test/turnkey-wordpress/releases)
 and [Plone](https://github.com/turnkeylinux-apps-test/turnkey-plone/releases).
+
+**Alpha projects**, at an early stage and to be tried on test machines only:
+[Mail Server](https://github.com/turnkeylinux-apps-test/turnkey-mailserver/releases) and
+[PBX](https://github.com/turnkeylinux-apps-test/turnkey-pbx/releases) (telephone system).
+Their state is in the [test results](https://github.com/turnkeylinux-apps-test/turnkeylinux-apps-test.github.io#alpha-projects).
 
 The only contributor is Daniele Lolli ([UncleDan](https://github.com/UncleDan)).
 We are not accepting applications to contribute at this time.

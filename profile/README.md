@@ -23,8 +23,9 @@ per TurnKey 19.1.1 ci sono quelle di
 e [Plone](https://github.com/turnkeylinux-apps-test/turnkey-plone/releases).
 
 **Progetti alpha**, ancora all'inizio e da provare solo su macchine di test:
-[Mail Server](https://github.com/turnkeylinux-apps-test/turnkey-mailserver/releases) (server di posta) e
-[PBX](https://github.com/turnkeylinux-apps-test/turnkey-pbx/releases) (centralino telefonico).
+[Mail Server](https://github.com/turnkeylinux-apps-test/turnkey-mailserver/releases) (server di posta),
+[PBX](https://github.com/turnkeylinux-apps-test/turnkey-pbx/releases) (centralino telefonico) e
+[Zuluru](https://github.com/turnkeylinux-apps-test/turnkey-zuluru/releases) (gestione di campionati sportivi).
 Lo stato è nella [pagina delle prove](https://github.com/turnkeylinux-apps-test/turnkeylinux-apps-test.github.io#alpha-projects).
 
 L'unico collaboratore è Daniele Lolli ([UncleDan](https://github.com/UncleDan)).
@@ -55,8 +56,9 @@ for TurnKey 19.1.1 there are images of
 and [Plone](https://github.com/turnkeylinux-apps-test/turnkey-plone/releases).
 
 **Alpha projects**, at an early stage and to be tried on test machines only:
-[Mail Server](https://github.com/turnkeylinux-apps-test/turnkey-mailserver/releases) and
-[PBX](https://github.com/turnkeylinux-apps-test/turnkey-pbx/releases) (telephone system).
+[Mail Server](https://github.com/turnkeylinux-apps-test/turnkey-mailserver/releases),
+[PBX](https://github.com/turnkeylinux-apps-test/turnkey-pbx/releases) (telephone system) and
+[Zuluru](https://github.com/turnkeylinux-apps-test/turnkey-zuluru/releases) (management of sports leagues).
 Their state is in the [test results](https://github.com/turnkeylinux-apps-test/turnkeylinux-apps-test.github.io#alpha-projects).
 
 The only contributor is Daniele Lolli ([UncleDan](https://github.com/UncleDan)).
